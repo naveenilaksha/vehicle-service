@@ -9,6 +9,7 @@ import lombok.*;
 @Getter
 @Setter
 public class Record {
+    //hhhhnbh
     private Long recordId;
     private Vehicle vehicle;
     private String serviceYear;
